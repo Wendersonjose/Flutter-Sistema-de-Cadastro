@@ -3,9 +3,12 @@
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-## 📋 Descrição
+> 🎓 **Projeto Acadêmico** - Sistema Móvel | 4º Período | Análise e Desenvolvimento de Sistemas
 
-Sistema de cadastro acadêmico desenvolvido em Dart/Flutter que demonstra conceitos de **Programação Orientada a Objetos**, especificamente:
+##  Descrição
+
+Sistema de cadastro acadêmico desenvolvido em Dart/Flutter que demonstra conceitos de 
+**Programação Orientada a Objetos**, 
 - **Herança simples**
 - **Classes abstratas**
 - **Polimorfismo**
@@ -90,24 +93,40 @@ bool aprovadoEmTodas(List<DisciplinaBase> disciplinas, {double corte = 6.0})
 
 ### Executando o Projeto
 
-#### Opção 1: Dart Puro
+#### Opção 1: DartPad Online (Recomendado)
+1. Acesse [DartPad](https://dartpad.dev/)
+2. Copie o conteúdo do arquivo `lib/main.dart`
+3. Cole no DartPad
+4. Clique em "Run"
+
+#### Opção 2: Dart Local
 ```bash
 # Clone o repositório
-cd flutter_application_1
+git clone https://github.com/Wendersonjose/Flutter-Sistema-de-Cadastro.git
+cd Flutter-Sistema-de-Cadastro
 
 # Execute o arquivo principal
 dart run lib/main.dart
 ```
 
-#### Opção 2: DartPad Online
-1. Acesse [DartPad](https://dartpad.dev)
-2. Copie o conteúdo do arquivo `lib/main.dart`
-3. Cole no DartPad
-4. Clique em "Run"
+#### Opção 3: Flutter
+```bash
+# Clone o repositório
+git clone https://github.com/Wendersonjose/Flutter-Sistema-de-Cadastro.git
+cd Flutter-Sistema-de-Cadastro
+
+# Instale as dependências
+flutter pub get
+
+# Execute o projeto
+flutter run
+```
 
 ## 📊 Exemplo de Saída
 
-```
+### 🖥️ Saída no Console
+
+```bash
 === RELATÓRIO ACADÊMICO ===
 
 Aluno: Wenderson José da Silva
@@ -126,8 +145,15 @@ Disciplina: Disciplina_C
 Notas: 6.0, 6.5, 6.0
 Média: 6.2 → Aprovado
 
-Resultado final (todas as disciplinas com média >= 6): Aprovado
+Resultado final (todas as disciplinas com média >= 6.0): Aprovado
 ```
+
+### 🎮 Testando no DartPad
+
+1. **Acesse**: [dartpad.dev](https://dartpad.dev/)
+2. **Cole o código** de `lib/main.dart`
+3. **Clique em "Run"**
+4. **Visualize** a saída no console à direita
 
 ## 🎓 Conceitos de POO Demonstrados
 
@@ -175,28 +201,68 @@ final dA = DisciplinaA(
 ## 📚 Estrutura do Projeto
 
 ```
-lib/
-└── main.dart          # Arquivo principal com todas as classes
-test/
-└── widget_test.dart   # Testes (padrão Flutter)
-pubspec.yaml           # Configurações do projeto
-README.md              # Este arquivo
+Flutter-Sistema-de-Cadastro/
+├── 📁 lib/
+│   └── 📄 main.dart          # Arquivo principal com todas as classes
+├── 📁 test/
+│   └── 📄 widget_test.dart   # Testes unitários (padrão Flutter)
+├── 📁 android/               # Configurações Android
+├── 📁 ios/                   # Configurações iOS
+├── 📁 web/                   # Configurações Web
+├── 📁 windows/               # Configurações Windows
+├── 📁 linux/                 # Configurações Linux
+├── 📁 macos/                 # Configurações macOS
+├── 📄 pubspec.yaml           # Dependências e configurações do projeto
+├── 📄 analysis_options.yaml  # Regras de análise de código
+└── 📄 README.md              # Este arquivo
 ```
+
+### 🎯 Arquivo Principal
+O código principal está localizado em `lib/main.dart` e contém:
+- **4 classes** implementando conceitos de POO
+- **Simulação completa** de um sistema acadêmico
+- **Exemplo prático** de uso das classes
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Dart** - Linguagem de programação
+- **Flutter** - Framework para desenvolvimento multiplataforma
+- **DartPad** - Ambiente de desenvolvimento online
+- **Programação Orientada a Objetos** - Paradigma principal
+- **VS Code** - IDE de desenvolvimento
 
 ## 🤝 Contribuições
 
 Este é um projeto educacional. Sugestões de melhorias são bem-vindas:
-- Adicionar mais disciplinas
-- Implementar sistema de pesos nas notas
-- Criar interface gráfica Flutter
-- Adicionar persistência de dados
+
+- ✨ Adicionar mais disciplinas
+- ⚖️ Implementar sistema de pesos nas notas
+- 🎨 Criar interface gráfica Flutter
+- 💾 Adicionar persistência de dados
+- 📊 Implementar gráficos de desempenho
+- 🔐 Adicionar sistema de autenticação
 
 ## 📄 Licença
 
 Projeto desenvolvido para fins educacionais - Curso de Análise e Desenvolvimento de Sistemas.
 
+## 🔗 Links Úteis
+
+- 🌐 [Repositório no GitHub](https://github.com/Wendersonjose/Flutter-Sistema-de-Cadastro)
+- 💻 [DartPad Online](https://dartpad.dev/)
+- 📚 [Documentação Dart](https://dart.dev/guides)
+- 📖 [Documentação Flutter](https://flutter.dev/docs)
+- 🎯 [Conceitos de POO em Dart](https://dart.dev/language/class-modifiers)
+
 ---
 
-**Desenvolvido por**: Wenderson José da Silva  
+<div align="center">
+
+**Desenvolvido por**: [Wenderson José da Silva](https://github.com/Wendersonjose)  
 **Disciplina**: Sistema Móvel - 4º Período  
+**Instituição**: Análise e Desenvolvimento de Sistemas  
 **Data**: Novembro de 2025
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wendersonjose)
+
+</div>
